@@ -1,1 +1,1 @@
-Bug tracking: https://bugs.launchpad.net/notepadqq
+Bug tracker: https://bugs.launchpad.net/notepadqq
