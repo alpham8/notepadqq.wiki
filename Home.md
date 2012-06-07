@@ -1,1 +1,1 @@
-Welcome to the notepadqq wiki!
+Bug tracking: https://bugs.launchpad.net/notepadqq
