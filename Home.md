@@ -1,1 +1,1 @@
-Bug tracker: https://bugs.launchpad.net/notepadqq
+Notepadqq Wiki
