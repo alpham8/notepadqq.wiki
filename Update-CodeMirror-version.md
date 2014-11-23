@@ -8,3 +8,5 @@ From within our [CodeMirror fork](https://github.com/notepadqq/CodeMirror):
     git checkout -b 4.8.0-nqq
     git merge 4.7.0-nqq
     git push --all
+
+Then, remember to update the submodule in Notepadqq to point to the new 4.8.0-nqq branch.
