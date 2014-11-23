@@ -1,3 +1,5 @@
+### Merge Upstream Changes
+
 Let's assume that Notepadqq is currently using CodeMirror 4.7.0 and you want to upgrade it to CodeMirror 4.8.0.
 From within our [CodeMirror fork](https://github.com/notepadqq/CodeMirror):
 
@@ -10,3 +12,11 @@ From within our [CodeMirror fork](https://github.com/notepadqq/CodeMirror):
     git push --all
 
 Then, remember to update the submodule in Notepadqq to point to the new 4.8.0-nqq branch.
+
+### Add any new Language to Nqq
+
+You can run the following command to get an idea of what modes were introduced with the last version:
+
+    git diff 4.7.0-nqq 4.8.0-nqq -- mode/meta.js
+
+Then, follow the instructions on how to add a new mode: https://github.com/notepadqq/notepadqq/wiki/How-to-let-Notepadqq-see-a-new-CodeMirror-language-%28mode%29
