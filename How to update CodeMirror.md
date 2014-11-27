@@ -18,7 +18,7 @@ Then, remember to update the submodule in Notepadqq to point to the new 4.8.0-nq
 
 ### Add any new Language to Nqq
 
-You can run the following command to get an idea of what modes were introduced with the last version:
+You can run the following command to get an idea of what modes were introduced between the two versions:
 
     git diff 4.7.0-nqq 4.8.0-nqq -- mode/meta.js
 
