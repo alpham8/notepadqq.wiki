@@ -9,6 +9,7 @@ From within our [CodeMirror fork](https://github.com/notepadqq/CodeMirror):
     git checkout master
     git pull origin master
     git pull upstream master
+    git pull upstream --tags
     git checkout 4.8.0
     git checkout -b 4.8.0-nqq
     git merge 4.7.0-nqq
