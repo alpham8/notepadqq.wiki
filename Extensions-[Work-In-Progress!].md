@@ -1,0 +1,36 @@
+# Notepadqq Extensions
+
+Each extension is a separate process that interacts with Notepadqq via local sockets. All messages are JSON objects.
+
+#### Messages from an extension to nqq, used to call a method on an object:
+
+    {
+		objectId: number,
+		method: string,
+		args: array of value
+	}
+	
+`objectId` is the identifier of the object. It can be a standard object identifier, or an identifier returned by another call. `method` is a string containing the name of the method to call, and `args` is an array of arguments for the method. For example, this messages prints "Hello World" on Notepadqq's stdout:
+
+    {
+		objectId: 1,
+		method: "print",
+		args: ["Hello World"]
+	}
+	
+#### Replies from nqq to the previous type of messages:
+
+    {
+        err: number,
+        return: value,
+        returnStubType: string
+    }
+    
+If `err` is null, no error occurred. `return` is the returned value, and if `returnStubType` is not empty then it means that the returned value is the id of an object (objectId).
+    
+#### Events (sent from notepadqq to an extension):
+
+    {
+        event: string,
+        args: array of value
+    }
