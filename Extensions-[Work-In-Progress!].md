@@ -1,22 +1,22 @@
 # Notepadqq Extensions
 
-Each extension is a separate process that interacts with Notepadqq via local sockets. All messages are JSON objects.
+Each extension is a separate process that interacts with Notepadqq via local sockets. All messages are JSON objects. Each message should NOT contain newlines. The following examples are written on multiple lines just for sake of clarity.
 
 #### Messages from an extension to nqq, used to call a method on an object:
 
     {
-		objectId: number,
-		method: string,
-		args: array of value
-	}
+        objectId: number,
+        method: string,
+        args: array of value
+    }
 	
 `objectId` is the identifier of the object. It can be a standard object identifier, or an identifier returned by another call. `method` is a string containing the name of the method to call, and `args` is an array of arguments for the method. For example, this messages prints "Hello World" on Notepadqq's stdout:
 
     {
-		objectId: 1,
-		method: "print",
-		args: ["Hello World"]
-	}
+        objectId: 1,
+        method: "print",
+        args: ["Hello World"]
+    }
 	
 #### Replies from nqq to the previous type of messages:
 
