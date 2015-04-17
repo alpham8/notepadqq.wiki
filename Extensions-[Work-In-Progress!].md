@@ -22,11 +22,11 @@ Each extension is a separate process that interacts with Notepadqq via local soc
 
     {
         err: number,
-        return: value,
-        returnStubType: string
+        result: value,
+        resultStubType: string
     }
     
-If `err` is null, no error occurred. `return` is the returned value, and if `returnStubType` is not empty then it means that the returned value is the id of an object (objectId).
+If `err` is null, no error occurred. `result` is the returned value, and if `resultStubType` is not empty then it means that the returned value is the id of an object (objectId).
     
 #### Events (sent from notepadqq to an extension):
 
