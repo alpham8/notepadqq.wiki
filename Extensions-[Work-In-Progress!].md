@@ -31,6 +31,21 @@ If `err` is null, no error occurred. `result` is the returned value, and if `res
 #### Events (sent from notepadqq to an extension):
 
     {
+        objectId: number,
         event: string,
         args: array of value
+    }
+
+`objectId` is the id of the sender of the event. `event` is the event name, `args` are the arguments.
+
+A special object can appear in any position within `args` to represent a Stub:
+
+    {"$__nqq__stub_type": string, "id": number}
+
+Example event:
+
+    {
+        objectId: 1,
+        event: "newWindow",
+        args: [ {"$__nqq__stub_type": "Window", "id": 102} ]
     }
