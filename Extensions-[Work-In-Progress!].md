@@ -10,7 +10,7 @@ Each extension is a separate process that interacts with Notepadqq via local soc
         args: array of value
     }
 	
-`objectId` is the identifier of the object. It can be a standard object identifier, or an identifier returned by another call. `method` is a string containing the name of the method to call, and `args` is an array of arguments for the method. For example, this messages prints "Hello World" on Notepadqq's stdout:
+`objectId` is the identifier of the object. It can be a standard object identifier, or an identifier returned by another call. `method` is a string containing the name of the method to call, and `args` is an array of arguments for the method. For example, this message prints "Hello World" on Notepadqq's stdout:
 
     {
         objectId: 1,
