@@ -25,7 +25,7 @@ Each extension is a separate process that interacts with Notepadqq via local soc
         result: value
     }
     
-If `err` is null, no error occurred. `result` is the returned value.
+If `err` is 0, no error occurred. `result` is the returned value.
 
 A special object can appear in any position within `result` to represent a Stub:
 
