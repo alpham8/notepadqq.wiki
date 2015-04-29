@@ -27,41 +27,57 @@ Create a new empty text file within your source folder. For our example, let's c
       Gemfile
       main.rb
 
-Content of `main.rb`:
+It's time to write `main.rb`:
 
-    require 'bundler/setup'
-    require_relative 'communication_interface'
-    
-    CommunicationInterface.runEventLoop do
-      
-      @nqq = CommunicationInterface.nqq
-      @initializedWindows = []
-    
-      # As soon as the extension is started, initialize
-      # all the opened windows.
-      @nqq.on(:currentExtensionStarted) do
-        @nqq.windows.each do |window|
-          initWindow(window)
-        end
-      end
-      
-      # Each time a new window gets opened, initialize it.
-      # When Notepadqq is starting and initializing all the extensions,
-      # we might not be fast enough to receive this event: this is why
-      # we initialize windows on currentExtensionStarted too.
-      @nqq.on(:newWindow) do |window|
-        initWindow(window)
-      end
-      
-      def initWindow(window)
-        # It could happen that we try to initialize this window twice:
-        # on @nqq.newWindow and on @nqq.currentExtensionStarted.
-        # We avoid it by keeping track of which window we already initialized.
-        return if @initializedWindows.include? window
-        @initializedWindows.push window
-        
-        # Print "Hello World!"
-        window.currentEditor.setValue("Hello World!")
-      end
-    
+```ruby
+require 'bundler/setup'
+require_relative 'communication_interface'
+
+CommunicationInterface.runEventLoop do
+  
+  @nqq = CommunicationInterface.nqq
+  @initializedWindows = []
+
+  # As soon as the extension is started, initialize
+  # all the opened windows.
+  @nqq.on(:currentExtensionStarted) do
+    @nqq.windows.each do |window|
+      initWindow(window)
     end
+  end
+  
+  # Each time a new window gets opened, initialize it.
+  # When Notepadqq is starting and initializing all the extensions,
+  # we might not be fast enough to receive this event: this is why
+  # we initialize windows on currentExtensionStarted too.
+  @nqq.on(:newWindow) do |window|
+    initWindow(window)
+  end
+  
+  def initWindow(window)
+    # It could happen that we try to initialize this window twice:
+    # on @nqq.newWindow and on @nqq.currentExtensionStarted.
+    # We avoid it by keeping track of which window we already initialized.
+    return if @initializedWindows.include? window
+    @initializedWindows.push window
+    
+    # Print "Hello World!"
+    window.currentEditor.setValue("Hello World!")
+  end
+
+end
+```
+
+### Manifest
+We're almost ready: we need a [manifest](Extensions-Manifest) to describe our extension. Create a new text file, `manifest.json`:
+
+    {
+      "name": "Hello World",
+      "unique_name": "com.nqq-examples.hello-world",
+      "author": "notepadqq",
+      "version": "1.0.0",
+      "description": "It writes Hello World on the first tab of any window.",
+      "runtime": "ruby",
+      "runtime_version": "2.1",
+      "main": "main.rb"
+    }
