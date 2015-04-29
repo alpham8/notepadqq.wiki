@@ -13,7 +13,7 @@ We'll develop an extension that will write "Hello World" on the first tab of any
     $ bundle init
 
 ### Include the communication interface
-Notepadqq communicates with the extensions via JSON messages (see [Extensions-Communication-Protocol](Extensions-Communication-Protocol)). You can (and should!) download a communication interface to abstract from this hard work. For Ruby, you find it here: https://github.com/notepadqq/example-extensions/tree/master/CommunicationInterfaces/Ruby
+Notepadqq communicates with the extensions via JSON messages (see [Extensions-Communication-Protocol](Extensions-Communication-Protocol)). You can (and should!) download a communication interface to abstract from this dirty work. For Ruby, you find it here: https://github.com/notepadqq/example-extensions/tree/master/CommunicationInterfaces/Ruby
 
 So, download `communication_interface.rb` and put it within your source folder (in our case, `hello-world/`).
 
