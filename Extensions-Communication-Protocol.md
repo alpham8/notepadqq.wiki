@@ -1,4 +1,4 @@
-# Extensions Communication Protocol [Work In Progress!]
+# Extensions Communication Protocol
 
 Each extension is a separate process that interacts with Notepadqq via local sockets. All messages are JSON objects. Each message should NOT contain newlines. The following examples are written on multiple lines just for sake of clarity.
 
