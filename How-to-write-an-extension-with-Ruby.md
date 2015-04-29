@@ -68,6 +68,8 @@ CommunicationInterface.runEventLoop do
 end
 ```
 
+Don't forget to require "bundler/setup": it's essential for being able to package the dependencies along with the extension.
+
 ### Manifest
 We're almost ready: we need a [manifest](Extensions-Manifest) to describe our extension. Create a new text file called `manifest.json`:
 
