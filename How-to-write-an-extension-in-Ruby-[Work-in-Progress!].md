@@ -83,3 +83,12 @@ We're almost ready: we need a [manifest](Extensions-Manifest) to describe our ex
     }
 
 You can already try the extension if you put its folder within `~/.config/Notepadqq/extensions/`.
+
+### Packaging
+We want to provide all the necessary dependencies along with our package, so run:
+
+    $ bundle package
+
+This will copy the required gems to `vendor/cache/`.
+
+Then, follow the steps at [Package an Extension](Package-an-extension) to create an archive.
