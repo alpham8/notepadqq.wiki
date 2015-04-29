@@ -7,11 +7,11 @@ Before you can load the extension in Notepadqq, you have to package it.
 Add a `manifest.json` file to the main directory of your extension. For example:
 
     {
-      "name": "example-4",
-      "unique_name": "com.notepadqq.example-4",
+      "name": "GUID Generator",
+      "unique_name": "com.notepadqq.guid-generator",
       "author": "notepadqq",
       "version": "1.0.0",
-      "description": "demo extension for Notepadqq",
+      "description": "A simple GUID generator",
       "runtime": "ruby",
       "runtime_version": "2.1",
       "main": "main.rb"
