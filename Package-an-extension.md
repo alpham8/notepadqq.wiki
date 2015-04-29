@@ -3,7 +3,7 @@
 Before you can load the extension in Notepadqq, you have to package it.
 
 ### Manifest
-Create a [Manifest](Extensions-Manifest)!
+Create a [manifest](Extensions-Manifest)!
 
 ### Prepare the package
 #### Ruby
