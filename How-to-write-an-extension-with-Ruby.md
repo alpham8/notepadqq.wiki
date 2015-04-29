@@ -69,7 +69,7 @@ end
 ```
 
 ### Manifest
-We're almost ready: we need a [manifest](Extensions-Manifest) to describe our extension. Create a new text file, `manifest.json`:
+We're almost ready: we need a [manifest](Extensions-Manifest) to describe our extension. Create a new text file called `manifest.json`:
 
     {
       "name": "Hello World",
