@@ -17,7 +17,7 @@ Notepadqq communicates with the extensions via JSON messages (see [Extensions-Co
 
 So, download `communication_interface.rb` and put it within your source folder (in our case, `hello-world/`).
 
-`communication_interface.rb` depends on `json`: edit your Gemfile and add the line `gem "json"`.
+`communication_interface.rb` depends on `json`: edit your Gemfile and add the line `gem "json"`, then run `bundle install`.
 
 ### Start to code
 Create a new empty text file within your source folder. For our example, let's call it `main.rb`. Now your directory structure should look like this:
@@ -76,8 +76,10 @@ We're almost ready: we need a [manifest](Extensions-Manifest) to describe our ex
       "unique_name": "com.nqq-examples.hello-world",
       "author": "notepadqq",
       "version": "1.0.0",
-      "description": "It writes Hello World on the first tab of any window.",
+      "description": "Writes Hello World on the first tab of any window.",
       "runtime": "ruby",
       "runtime_version": "2.1",
       "main": "main.rb"
     }
+
+You can already try the extension if you put its folder within `~/.config/Notepadqq/extensions/`.
