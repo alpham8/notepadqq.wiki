@@ -1,5 +1,7 @@
 # How to write an extension with Ruby
 
+**WARNING: THIS IS AN ALPHA FEATURE. YOU WON'T FIND IT IN THE NOTEPADQQ MASTER BRANCH.**
+
 ### What you'll need
 You'll need [Ruby](https://www.ruby-lang.org/) (of course) and [Bundler](http://bundler.io/). We will assume that you have a basic understanding of these two softwares.
 
