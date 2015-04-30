@@ -1,5 +1,7 @@
 # Extensions Communication Protocol
 
+**WARNING: THIS IS AN ALPHA FEATURE. YOU WON'T FIND IT IN THE NOTEPADQQ MASTER BRANCH.**
+
 Each extension is a separate process that interacts with Notepadqq via local sockets. All messages are JSON objects. Each message should NOT contain newlines. The following examples are written on multiple lines just for sake of clarity.
 
 #### Messages from an extension to nqq, used to call a method on an object:
