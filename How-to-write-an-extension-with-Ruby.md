@@ -31,11 +31,18 @@ It's time to write `main.rb`:
 
 ```ruby
 require 'bundler/setup'
-require_relative 'communication_interface'
+require 'notepadqq_api'
 
-CommunicationInterface.runEventLoop do
+# Initialize a new API instance
+notepadqqApi = NotepadqqApi.new
+
+# Start the event loop
+notepadqqApi.runEventLoop do
   
-  @nqq = CommunicationInterface.nqq
+  # Get a reference to the main Notepadqq object
+  @nqq = notepadqqApi.notepadqq
+  
+  # Array of already initialized windows
   @initializedWindows = []
 
   # As soon as the extension is started, initialize
