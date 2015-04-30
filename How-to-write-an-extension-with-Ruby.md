@@ -25,7 +25,6 @@ Finally, install the gem by running `bundle install`.
 Create a new empty text file within your source folder. For our example, let's call it `main.rb`. Now your directory structure should look like this:
 
     hello-world/
-      communication_interface.rb
       Gemfile
       main.rb
 
