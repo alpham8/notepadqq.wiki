@@ -35,41 +35,21 @@ require 'bundler/setup'
 require 'notepadqq_api'
 
 # Initialize a new API instance
-notepadqqApi = NotepadqqApi.new
+@notepadqqApi = NotepadqqApi.new
 
 # Start the event loop
-notepadqqApi.runEventLoop do
+@notepadqqApi.runEventLoop do
   
   # Get a reference to the main Notepadqq object
-  @nqq = notepadqqApi.notepadqq
-  
-  # Array of already initialized windows
-  @initializedWindows = []
+  @nqq = @notepadqqApi.notepadqq
 
-  # As soon as the extension is started, initialize
-  # all the opened windows.
+  # Print something as soon as the extension starts
   @nqq.on(:currentExtensionStarted) do
-    @nqq.windows.each do |window|
-      initWindow(window)
-    end
+    puts "Started"
   end
   
   # Each time a new window gets opened, initialize it.
-  # When Notepadqq is starting and initializing all the extensions,
-  # we might not be fast enough to receive this event: this is why
-  # we initialize windows on currentExtensionStarted too.
-  @nqq.on(:newWindow) do |window|
-    initWindow(window)
-  end
-  
-  def initWindow(window)
-    # It could happen that we try to initialize this window twice:
-    # on @nqq.newWindow and on @nqq.currentExtensionStarted.
-    # We avoid it by keeping track of which window we already initialized.
-    return if @initializedWindows.include? window
-    @initializedWindows.push window
-    
-    # Print "Hello World!"
+  @notepadqqApi.onWindowCreated do |window|
     window.currentEditor.setValue("Hello World!")
   end
 
