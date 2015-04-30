@@ -12,12 +12,14 @@ We'll develop an extension that will write "Hello World" on the first tab of any
     $ cd hello-world
     $ bundle init
 
-### Include the communication interface
-Notepadqq communicates with the extensions via JSON messages (see [Extensions-Communication-Protocol](Extensions-Communication-Protocol)). You can (and should!) download a communication interface to abstract from this dirty work. For Ruby, you find it here: https://github.com/notepadqq/example-extensions/tree/master/CommunicationInterfaces/Ruby
+### Include the Notepadqq APIs
+Notepadqq communicates with the extensions via JSON messages (see [Extensions-Communication-Protocol](Extensions-Communication-Protocol)). You can (and should!) download a library to abstract from this dirty work. For Ruby, you find it here: https://rubygems.org/gems/notepadqq_api
 
-So, download `communication_interface.rb` and put it within your source folder (in our case, `hello-world/`).
+So, add notepadqq_api to your Gemfile specifying the version you want to use. For example:
 
-`communication_interface.rb` depends on `json`: edit your Gemfile and add the line `gem "json"`, then run `bundle install`.
+    gem 'notepadqq_api', '~> x.y.z'
+
+Finally, install the gem by running `bundle install`.
 
 ### Start to code
 Create a new empty text file within your source folder. For our example, let's call it `main.rb`. Now your directory structure should look like this:
