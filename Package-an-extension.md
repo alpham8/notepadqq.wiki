@@ -9,7 +9,7 @@ Create a [manifest](Extensions-Manifest)!
 #### Ruby
 You have to use Bundler to copy the extension dependencies to `vendor/cache`: run
 
-    bundle package --all-platforms
+    $ bundle package --all-platforms
 
 When creating the compressed package in the next step, you **must not** include the `vendor/bundle` directory. 
 
