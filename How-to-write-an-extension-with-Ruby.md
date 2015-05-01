@@ -79,7 +79,7 @@ You can already try the extension if you put its folder within `~/.config/Notepa
 ### Packaging
 We want to provide all the necessary dependencies along with our package, so run:
 
-    $ bundle package
+    $ bundle package --all-platforms
 
 This will copy the required gems to `vendor/cache/`.
 
