@@ -37,13 +37,13 @@ require 'bundler/setup'
 require 'notepadqq_api'
 
 # Initialize a new API instance
-@notepadqqApi = NotepadqqApi.new
+@api = NotepadqqApi.new
 
 # Start the event loop
-@notepadqqApi.run_event_loop do
+@api.run_event_loop do
   
   # Get a reference to the main Notepadqq object
-  @nqq = @notepadqqApi.notepadqq
+  @nqq = @api.notepadqq
 
   # Print something as soon as the extension starts
   @nqq.on(:currentExtensionStarted) do
@@ -51,7 +51,7 @@ require 'notepadqq_api'
   end
   
   # Each time a new window gets opened, initialize it.
-  @notepadqqApi.on_window_created do |window|
+  @api.on_window_created do |window|
     window.currentEditor.setValue("Hello World!")
   end
 
