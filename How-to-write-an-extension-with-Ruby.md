@@ -40,7 +40,7 @@ require 'notepadqq_api'
 @notepadqqApi = NotepadqqApi.new
 
 # Start the event loop
-@notepadqqApi.runEventLoop do
+@notepadqqApi.run_event_loop do
   
   # Get a reference to the main Notepadqq object
   @nqq = @notepadqqApi.notepadqq
@@ -51,7 +51,7 @@ require 'notepadqq_api'
   end
   
   # Each time a new window gets opened, initialize it.
-  @notepadqqApi.onWindowCreated do |window|
+  @notepadqqApi.on_window_created do |window|
     window.currentEditor.setValue("Hello World!")
   end
 
