@@ -23,10 +23,11 @@ Each extension is a separate process that interacts with Notepadqq via local soc
 #### Replies from nqq to the previous type of messages:
 
     {
+        result: value,     # Always present
         err: number,
-        result: value
+        errStr: number,
     }
-    
+
 If `err` is 0, no error occurred. `result` is the returned value.
 
 A special object can appear in any position within `result` to represent a Stub:
