@@ -25,7 +25,7 @@ Each extension is a separate process that interacts with Notepadqq via local soc
     {
         result: value,     # Always present
         err: number,
-        errStr: number,
+        errStr: string,
     }
 
 If `err` is 0, no error occurred. `result` is the returned value.
