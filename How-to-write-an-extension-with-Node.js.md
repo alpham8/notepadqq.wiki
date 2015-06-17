@@ -1,4 +1,4 @@
-# How to write an extension with Ruby
+# How to write an extension with Node.js
 
 **WARNING: THIS IS AN ALPHA FEATURE. YOU WON'T FIND IT IN THE NOTEPADQQ MASTER BRANCH.**
 
