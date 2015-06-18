@@ -13,7 +13,7 @@ Create a new empty directory for your extension. We need two special files insid
 {
   "name": "Hello World",
   "unique_name": "com.example.my-hello-world",
-  "author": "notepadqq",
+  "author": "John Doe",
   "version": "1.0.0",
   "description": "My first extension",
   "runtime": "nodejs",
