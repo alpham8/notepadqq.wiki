@@ -3,10 +3,10 @@
 **WARNING: THIS IS AN ALPHA FEATURE. YOU WON'T FIND IT IN THE NOTEPADQQ MASTER BRANCH.**
 
 ### What you'll need
-You'll need [Ruby](https://www.ruby-lang.org/) (of course) and [Bundler](http://bundler.io/). We will assume that you have a basic understanding of these two softwares.
+You'll need [Node.js](https://www.ruby-lang.org/) (of course). Notepadqq supports Node 0.12. We will assume that you have a basic understanding of this platform.
 
 ### Let's begin
-Create a new empty directory for your extension, then run `bundle init` to create a default [Gemfile](http://bundler.io/gemfile.html) in that directory.
+Create a new empty directory for your extension.
 
 We'll develop an extension that will write "Hello World" on the first tab of any window. So:
 
