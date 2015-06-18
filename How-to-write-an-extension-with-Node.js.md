@@ -21,14 +21,12 @@ Create a new empty directory for your extension. We need two special files insid
 }
 ```
 
-The other file, `package.json`, is a basic package file for Node that specifies our dependencies :
+The other file, `package.json`, is a basic package file for Node that specifies our dependencies:
 ```json
 {
   "name": "hello-world",
   "version": "1.0.0",
-  "dependencies": {
-    "notepadqq-api": ">=0.9.1 <0.10.0"
-  },
+  "dependencies": { },
   "private": true
 }
 ```
