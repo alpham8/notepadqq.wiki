@@ -34,22 +34,24 @@ The other file, `package.json`, is a basic package file for Node that specifies 
 ### Include the Notepadqq APIs
 Notepadqq communicates with the extensions via JSON messages (see [Extensions-Communication-Protocol](Extensions-Communication-Protocol)). You can (and should!) download a library to abstract from this dirty work. For Node, you find it here: https://www.npmjs.com/package/notepadqq-api
 
-So, install notepadqq-api by running:
+So, install notepadqq-api by running the following command from your extension directory:
 
     npm install notepadqq-api --save
 
 This will automatically update your `package.json`.
 
 ### Start to code
-Create a new empty text file within your source folder. For our example, let's call it `main.rb`. Now your directory structure should look like this:
+Create a new empty text file within your source folder. For our example, let's call it `main.js` as specified in `nqq-manifest.json`. Now your directory structure should look like this:
 
     hello-world/
-      Gemfile
-      main.rb
+      main.js
+      node_modules/
+      nqq-manifest.json
+      package.json
 
-It's time to write `main.rb`:
+It's time to write `main.js`:
 
-```ruby
+```javascript
 require 'bundler/setup'
 require 'notepadqq_api'
 
@@ -74,24 +76,6 @@ require 'notepadqq_api'
 
 end
 ```
-
-Don't forget to require "bundler/setup": it's essential for being able to package the dependencies along with the extension.
-
-### Manifest
-We're almost ready: we need a [manifest](Extensions-Manifest) to describe our extension. Create a new text file called `manifest.json`:
-
-    {
-      "name": "Hello World",
-      "unique_name": "com.nqq-examples.hello-world",
-      "author": "notepadqq",
-      "version": "1.0.0",
-      "description": "Writes Hello World on the first tab of any window.",
-      "runtime": "ruby",
-      "runtime_version": "2.1",
-      "main": "main.rb"
-    }
-
-You can already try the extension if you put its folder within `~/.config/Notepadqq/extensions/`.
 
 ### Packaging
 We want to provide all the necessary dependencies along with our package, so run:
