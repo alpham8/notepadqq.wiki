@@ -73,4 +73,4 @@ To build a package, run the following command from the extension's folder:
 
     $ node /usr/share/notepadqq/extension_tools/pack.js . npm
 
-This will create a `hello-world-1.0.0.nqqext` in the current directory.
+This will create the package `hello-world-1.0.0.nqqext` in the current directory. You're ready to test and distribute it!
