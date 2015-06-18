@@ -6,13 +6,32 @@
 You'll need [Node.js](https://www.ruby-lang.org/) (of course). Notepadqq supports Node 0.12. We will assume that you have a basic understanding of this platform.
 
 ### Let's begin
-Create a new empty directory for your extension.
+Create a new empty directory for your extension. We need two special files inside this directory: `nqq-manifest.json` and `package.json`. 
 
-We'll develop an extension that will write "Hello World" on the first tab of any window. So:
+`nqq-manifest.json` contains information about your extension for Notepadqq:
+```json
+{
+  "name": "Hello World",
+  "unique_name": "com.example.my-hello-world",
+  "author": "notepadqq",
+  "version": "1.0.0",
+  "description": "My first extension",
+  "runtime": "nodejs",
+  "main": "main.js"
+}
+```
 
-    $ mkdir hello-world
-    $ cd hello-world
-    $ bundle init
+The other file, `package.json`, is a basic package file for Node that specifies our dependencies :
+```json
+{
+  "name": "hello-world",
+  "version": "1.0.0",
+  "dependencies": {
+    "notepadqq-api": ">=0.9.1 <0.10.0"
+  },
+  "private": true
+}
+```
 
 ### Include the Notepadqq APIs
 Notepadqq communicates with the extensions via JSON messages (see [Extensions-Communication-Protocol](Extensions-Communication-Protocol)). You can (and should!) download a library to abstract from this dirty work. For Ruby, you find it here: https://rubygems.org/gems/notepadqq_api
