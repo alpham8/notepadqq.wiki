@@ -34,7 +34,7 @@ The other file, `package.json`, is a basic package file for Node that specifies 
 ```
 
 ### Include the Notepadqq APIs
-Notepadqq communicates with the extensions via JSON messages (see [Extensions-Communication-Protocol](Extensions-Communication-Protocol)). You can (and should!) download a library to abstract from this dirty work. For Ruby, you find it here: https://rubygems.org/gems/notepadqq_api
+Notepadqq communicates with the extensions via JSON messages (see [Extensions-Communication-Protocol](Extensions-Communication-Protocol)). You can (and should!) download a library to abstract from this dirty work. For Node, you find it here: https://www.npmjs.com/package/notepadqq-api
 
 So, add notepadqq_api to your Gemfile specifying the version you want to use. For example:
 
