@@ -62,9 +62,7 @@ NotepadqqApi.connect(function(api) {
 
     // We initialize each window here
     api.onWindowInitialization(function(window) {
-        
         window.currentEditor().setValue("Hello World!");
-
     });
 
 });
