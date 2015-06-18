@@ -1,6 +1,6 @@
 # Extensions Manifest
 
-The manifest is a special file, called `manifest.json` and located within the main directory of your extension, that describes the extension. For example:
+The manifest is a special file, called `nqq-manifest.json` and located within the main directory of your extension, that describes the extension. For example:
 
     {
       "name": "GUID Generator",
