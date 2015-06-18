@@ -8,7 +8,7 @@ You'll need [Node.js](https://www.ruby-lang.org/) (of course). Notepadqq support
 ### Let's begin
 Create a new empty directory for your extension. We need two special files inside this directory: `nqq-manifest.json` and `package.json`. 
 
-`nqq-manifest.json` contains information about your extension for Notepadqq (details [here](Extensions-Manifest)):
+`nqq-manifest.json` contains information for Notepadqq about your extension (details [here](Extensions-Manifest)):
 ```json
 {
   "name": "Hello World",
