@@ -41,7 +41,7 @@ So, install notepadqq-api by running the following command from your extension d
 This will automatically update your `package.json`.
 
 ### Start to code
-Create a new empty text file within your source folder. For our example, let's call it `main.js` as specified in `nqq-manifest.json`. Now your directory structure should look like this:
+Create a new empty text file within your extension folder. For our example, let's call it `main.js` as specified in `nqq-manifest.json`. Now your directory structure should look like this:
 
     hello-world/
       main.js
@@ -69,10 +69,8 @@ NotepadqqApi.connect(function(api) {
 ```
 
 ### Packaging
-We want to provide all the necessary dependencies along with our package, so run:
+To build a package, run the following command from the extension's folder:
 
-    $ bundle package --all-platforms
+    $ node /usr/share/notepadqq/extension_tools/pack.js . npm
 
-This will copy the required gems to `vendor/cache/`.
-
-Then, follow the steps at [Package an Extension](Package-an-extension) to create an archive.
+This will create a `hello-world-1.0.0.nqqext` in the current directory.
