@@ -34,11 +34,11 @@ The other file, `package.json`, is a basic package file for Node that specifies 
 ### Include the Notepadqq APIs
 Notepadqq communicates with the extensions via JSON messages (see [Extensions-Communication-Protocol](Extensions-Communication-Protocol)). You can (and should!) download a library to abstract from this dirty work. For Node, you find it here: https://www.npmjs.com/package/notepadqq-api
 
-So, add notepadqq_api to your Gemfile specifying the version you want to use. For example:
+So, install notepadqq-api by running:
 
-    gem 'notepadqq_api', '~> x.y.z'
+    npm install notepadqq-api --save
 
-Finally, install the gem by running `bundle install`.
+This will automatically update your `package.json`.
 
 ### Start to code
 Create a new empty text file within your source folder. For our example, let's call it `main.rb`. Now your directory structure should look like this:
