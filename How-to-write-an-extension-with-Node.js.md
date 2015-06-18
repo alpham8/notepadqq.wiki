@@ -52,29 +52,22 @@ Create a new empty text file within your source folder. For our example, let's c
 It's time to write `main.js`:
 
 ```javascript
-require 'bundler/setup'
-require 'notepadqq_api'
+var NotepadqqApi = require("notepadqq-api").NotepadqqApi
 
-# Initialize a new API instance
-@api = NotepadqqApi.new
+// Connect to notepadqq
+NotepadqqApi.connect(function(api) {
+    
+    // Print something as soon as the extension starts
+    console.log("Started");
 
-# Start the event loop
-@api.run_event_loop do
-  
-  # Get a reference to the main Notepadqq object
-  @nqq = @api.notepadqq
+    // We initialize each window here
+    api.onWindowInitialization(function(window) {
+        
+        window.currentEditor().setValue("Hello World!");
 
-  # Print something as soon as the extension starts
-  @nqq.on(:currentExtensionStarted) do
-    puts "Started"
-  end
-  
-  # Each time a new window gets opened, initialize it.
-  @api.on_window_created do |window|
-    window.currentEditor.setValue("Hello World!")
-  end
+    });
 
-end
+});
 ```
 
 ### Packaging
