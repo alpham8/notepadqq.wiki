@@ -52,19 +52,33 @@ Create a new empty text file within your extension folder. For our example, let'
 It's time to write `main.js`:
 
 ```javascript
+// First, require the module 
 var NotepadqqApi = require("notepadqq-api").NotepadqqApi
-
-// Connect to notepadqq
+ 
+// Connect to Notepadqq 
 NotepadqqApi.connect(function(api) {
-    
-    // Print something as soon as the extension starts
-    console.log("Started");
-
-    // We initialize each window here
+ 
+    // Print the version of Notepadqq to the console 
+    console.log("Version " + api.notepadqq.version())
+ 
+    // We initialize each window here 
     api.onWindowInitialization(function(window) {
-        window.currentEditor().setValue("Hello World!");
+ 
+        // Add a new menu item 
+        var menu = window.addExtensionMenuItem(api.extensionId, "My menu")
+ 
+        // Add an handler to the "triggered" event of the menu item: it 
+        // will be called when the user clicks on the menu. 
+        menu.on("triggered", function() {
+ 
+            // Replace the selected text in the currently opened tab 
+            // with the string "Hello World" 
+            window.currentEditor().setSelectionsText(["Hello World"]);
+ 
+        });
+ 
     });
-
+ 
 });
 ```
 
