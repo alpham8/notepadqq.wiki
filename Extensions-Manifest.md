@@ -17,5 +17,5 @@ The manifest is a special file, called `nqq-manifest.json` and located within th
 * **author** is the author of the extension.
 * **version** is the version of the extension.
 * **description** is a description of the extension.
-* **runtime** is used to let Notepadqq know how to handle the extension. For now, the only supported runtime is `nodejs`.
+* **runtime** is used to let Notepadqq know how to handle the extension. Currently, the only supported runtime is `nodejs`.
 * **main** is a file name that represents the entry point of the extension.
