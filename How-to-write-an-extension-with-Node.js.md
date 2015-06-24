@@ -1,9 +1,9 @@
 # How to write an extension with Node.js
 
-**WARNING: THIS IS AN ALPHA FEATURE. YOU WON'T FIND IT IN THE NOTEPADQQ MASTER BRANCH.**
-
 ### What you'll need
 You'll need [Node.js](https://www.ruby-lang.org/) (of course). Notepadqq supports Node 0.12. We will assume that you have a basic understanding of this platform.
+
+API Reference: http://notepadqq.altervista.org/wp/api/
 
 ### Let's begin
 Create a new empty directory for your extension. We need two special files inside this directory: `nqq-manifest.json` and `package.json`. 
