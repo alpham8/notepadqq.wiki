@@ -9,7 +9,18 @@ If you don't know the two letters code for your language, you can find it here: 
 
 This will generate the file `src/translations/notepadqq_xx.ts`.
 
-### 2. Translate the generated file
+### 2. Update the project file
+
+If you're creating new translation file, add it to `ui.pro`, at the bottom of the `TRANSLATIONS` variable:
+
+    TRANSLATIONS = \
+        ../translations/notepadqq_de.ts \
+        ../translations/notepadqq_fr.ts \
+        [...]
+        ../translations/notepadqq_pl.ts \
+        ../translations/notepadqq_xx.ts
+
+### 3. Translate the generated file
 
 You can use Qt Linguist to translate the file:
 
