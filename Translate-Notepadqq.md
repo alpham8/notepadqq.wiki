@@ -13,3 +13,7 @@ This will generate the file `src/translations/notepadqq_xx.ts`.
 You can use Qt Linguist to translate the file:
 
     linguist src/translations/notepadqq_xx.ts
+
+
+
+Read more: http://doc.qt.io/qt-5/linguist-manager.html
