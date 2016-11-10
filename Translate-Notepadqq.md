@@ -11,14 +11,28 @@ This will generate the file `src/translations/notepadqq_xx.ts`.
 
 ### 2. Update the project file
 
-If you're creating new translation file, add it to `ui.pro`, at the bottom of the `TRANSLATIONS` variable:
+If you're creating new translation file, add the corresponding path to `src/ui/ui.pro`, at the bottom of the `TRANSLATIONS` variable:
 
-    TRANSLATIONS = \
-        ../translations/notepadqq_de.ts \
-        ../translations/notepadqq_fr.ts \
-        [...]
-        ../translations/notepadqq_pl.ts \
-        ../translations/notepadqq_xx.ts
+```qmake
+TRANSLATIONS = \
+    ../translations/notepadqq_de.ts \
+    ../translations/notepadqq_fr.ts \
+    # ...
+    ../translations/notepadqq_pl.ts \
+    ../translations/notepadqq_xx.ts # Add this line
+```
+
+In addition, you should edit `src/ui/resources.qrc` and, in the `/translations` section, add the corresponding line like this:
+
+```xml
+<qresource prefix="/translations">
+    <file alias="notepadqq_de.qm">../translations/notepadqq_de.qm</file>
+    <file alias="notepadqq_fr.qm">../translations/notepadqq_fr.qm</file>
+    <file alias="notepadqq_hu.qm">../translations/notepadqq_hu.qm</file>
+    <!-- ... -->
+    <file alias="notepadqq_xx.qm">../translations/notepadqq_xx.qm</file> <!-- Add this line -->
+</qresource>
+```
 
 ### 3. Translate the generated file
 
