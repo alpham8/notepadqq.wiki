@@ -40,6 +40,6 @@ You can use Qt Linguist to translate the file:
 
     linguist src/translations/notepadqq_xx.ts
 
-
+At this point, you can rebuild Notepadqq to let it use the new localization.
 
 Read more: http://doc.qt.io/qt-5/linguist-manager.html
