@@ -11,7 +11,7 @@ This will generate the file `src/translations/notepadqq_xx.ts`.
 
 ### 2. Update the project file
 
-If you're creating new translation file, add the corresponding path to `src/ui/ui.pro`, at the bottom of the `TRANSLATIONS` variable:
+If you're creating a new translation file, add the corresponding path to `src/ui/ui.pro`, at the bottom of the `TRANSLATIONS` variable:
 
 ```qmake
 TRANSLATIONS = \
