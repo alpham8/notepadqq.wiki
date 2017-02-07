@@ -1,3 +1,7 @@
+### 0. Download the code
+
+We suggest to fork the project and clone it using git.
+
 ### 1. Create or Update a Translation File
 
 Run the following command:
