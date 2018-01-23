@@ -17,7 +17,11 @@ From within our [CodeMirror fork](https://github.com/notepadqq/CodeMirror):
     git push --tags
 
 Then, remember to update the subtree in Notepadqq to point to the new 4.8.0-nqq branch.
-
+<!--
+    git remote add -f CodeMirror git@github.com:notepadqq/CodeMirror.git  # First time only
+    cd src/editor/libs/codemirror
+    git pull -s subtree CodeMirror 4.8.0-nqq
+-->
 ### Add any new Language to Nqq
 
 You can run the following command to get an idea of what modes were introduced between the two versions:
