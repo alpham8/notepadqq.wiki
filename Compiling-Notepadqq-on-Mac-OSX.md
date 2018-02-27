@@ -9,16 +9,16 @@ Notepadqq requires at least version 5.x of `qt`, along with `qt5-qtwebkit` to co
 1. Install [Homebrew](https://brew.sh/) following the instructions on their website, if you do not already have it.
 1. Open a terminal and install qt with the `brew` command:
 ```
-brew install qt
+brew install qt@5.5
 ```
 3. Add qt's executables to your `$PATH`:
 ```
-echo 'export PATH="/usr/local/opt/qt/bin:$PATH"' >> ~/.bashrc
+echo 'export PATH="/usr/local/opt/qt@5.5/bin:$PATH"' >> ~/.bashrc
 ```
 4. Open a new terminal session so that the system variable change takes effect.
 5. Symlink qt's libraries to the appropriate system location so that qmake will be able to find them when you go to compile Notepadqq:
 ```
-brew link --force qt
+brew link --force qt@5.5
 ```
 
 ### Compiling Notepadqq
