@@ -15,7 +15,7 @@ This will generate the file `src/translations/notepadqq_xx.ts`.
 
 ### 2. Update the project file
 
-If you're creating a new translation file, add the corresponding path to `src/ui/ui.pro`, at the bottom of the `TRANSLATIONS` variable:
+If you're creating a new translation file, add the corresponding path to `src/ui/ui.pro`, inside the `TRANSLATIONS` variable in alphabetic order:
 
 ```qmake
 TRANSLATIONS = \
@@ -25,6 +25,7 @@ TRANSLATIONS = \
     ../translations/notepadqq_pl.ts \
     ../translations/notepadqq_xx.ts # Add this line
 ```
+Then do the same thing for the `QMAKE_CLEAN` variable.
 
 In addition, you should edit `src/ui/resources.qrc` and, in the `/translations` section, add the corresponding line like this:
 
