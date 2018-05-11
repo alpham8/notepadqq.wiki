@@ -1,4 +1,4 @@
-![screen shot 2018-02-26 at 18 41 24](https://user-images.githubusercontent.com/10284121/36705940-d58b86e4-1b24-11e8-84c1-4dab99722959.png)
+<p align="center"><img src="https://notepadqq.com/_static/screenshots/macos.png" width="755">
 
 ## Compile Instructions
 
