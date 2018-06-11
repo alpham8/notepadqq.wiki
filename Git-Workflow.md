@@ -21,6 +21,8 @@ In particular, these are the prefixes you can use:
   Example: `refactor: rename x and tmp variables to more meaningful names`
  * **style:** for code style formatting.  
   Example: `style: convert tabs to spaces`
+ * **l10n:** for translations.  
+  Example: `l10n: update Italian translation`
  * **test:** for unit tests.
 
 Please make sure that each commit fits in one and only one of these categories. If not, consider splitting it in smaller, more meaningful commits.
