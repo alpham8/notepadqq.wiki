@@ -9,4 +9,4 @@ The following need to be done when releasing a new version:
 
 Optional, but should really be done:
 
-* Test on our [most common configurations](https://notepadqq.com/api/stat/view.html) to make sure we don't have any big distro-specific issues.
+* Test on our [most common configurations](https://notepadqq.com/api/stat/view.html) to make sure we don't have any big distro-specific issues (such as Qt version compile-time incompatibilities).
