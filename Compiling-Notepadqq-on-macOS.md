@@ -28,13 +28,13 @@ brew link --force qt@5.5
 ```
 ./configure
 ```
-The script should find successfully find all the required qt libraries and generate a Makefile. If the script says "Not Found" for any of the required libraries, please make sure that you have linked the qt libraries into your `$PATH` through the above described `brew` command.
+The script should find successfully all the required qt libraries and generate a Makefile. If the script says "Not Found" for any of the required libraries, please make sure that you have linked the qt libraries into your `$PATH` through the above described `brew` command.
 
 4. Compile it!
 ```
 make
 ```
-5. Notepadqq should successfully compile, and the compiled .app can be found in `notepadqq-x.x.x/out/release/notepadqq.app`. You can copy the `notepadqq.app` file into your Applications directory, and you are all good to go!
+5. Notepadqq should successfully compile, and the compiled `.app` can be found in `notepadqq-x.x.x/out/release/notepadqq.app`. You can copy the `notepadqq.app` file into your Applications directory, and you are all good to go!
 
 
 (Authored by [Meissa](https://github.com/Meissa))
