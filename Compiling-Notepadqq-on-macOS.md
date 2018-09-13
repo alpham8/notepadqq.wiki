@@ -13,8 +13,10 @@ brew install qt
 ```
 3. Add qt's executables to your `$PATH`:
 ```
-echo 'export PATH="/usr/local/Cellar/qt/5.11.1/bin:$PATH"' >> ~/.bashrc
+echo 'export PATH="/usr/local/Cellar/qt/<version>/bin:$PATH"' >> ~/.bashrc
 ```
+  where you should replace `<version>` with the version of Qt that you just installed, for example "5.11.1".
+
 4. Open a new terminal session so that the system variable change takes effect.
 <!--5. Symlink qt's libraries to the appropriate system location so that qmake will be able to find them when you go to compile Notepadqq:
 ```
