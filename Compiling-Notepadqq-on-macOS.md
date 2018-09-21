@@ -7,9 +7,9 @@
 Notepadqq requires at least version 5.x of `qt`, along with `QtWebEngine` to compile. The easiest way to download and install the required dependencies is through Homebrew:
 
 1. Install [Homebrew](https://brew.sh/) following the instructions on their website, if you do not already have it.
-1. Open a terminal and install qt with the `brew` command:
+1. Open a terminal and install the dependencies with the `brew` command:
 ```
-brew install qt
+brew install qt uchardet
 ```
 3. Add qt's executables to your `$PATH`:
 ```
