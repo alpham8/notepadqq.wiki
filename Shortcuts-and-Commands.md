@@ -9,6 +9,15 @@ Standard text editing shortcuts work fine:
 `Ctrl+Y`    Redo<br>
 `Ctrl+F`    Find
 
+### Language Hints
+
+Hit `Ctrl + Space` to open a contextual menu with suggestions from your current code and your current language:
+
+![Language Hints Example](https://i0.wp.com/notepadqq.com/wp/wp-content/uploads/2014/11/hint.png?w=474&ssl=1)
+
+And if you’re editing a plain text file, you can still get suggestions for all the words contained within the document.
+(From news post [What we’ll find in Notepadqq 0.40.0](https://notepadqq.com/wp/2014/11/what-well-find-in-notepadqq-0-40-0/))
+
 ### Multiselection
 
 Select a block of columns from multiple lines at the one time for cutting, copying, pasting, typing or deleting text:<br>
