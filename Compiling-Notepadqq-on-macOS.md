@@ -9,11 +9,11 @@ Notepadqq requires at least version 5.x of `qt`, along with `QtWebEngine` to com
 1. Install [Homebrew](https://brew.sh/) following the instructions on their website, if you do not already have it.
 1. Open a terminal and install the dependencies with the `brew` command:
 ```
-brew install qt uchardet
+brew install qt uchardet pkg-config
 ```
 3. Add qt's executables to your `$PATH`:
 ```
-echo 'export PATH="/usr/local/Cellar/qt/<version>/bin:$PATH"' >> ~/.bashrc
+echo 'export PATH="/usr/local/Cellar/qt/<version>/bin:$PATH"' >> ~/.bash_profile
 ```
   where you should replace `<version>` with the version of Qt that you just installed, for example "5.11.1".
 
