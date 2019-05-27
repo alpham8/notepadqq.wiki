@@ -23,5 +23,3 @@ Notepadqq gives you a hand with multiple selection, regular expression searches,
  
 [![multiselect](https://user-images.githubusercontent.com/4319621/36907445-f89b0a4e-1e38-11e8-8e17-b85a23eb4a04.gif)](https://notepadqq.com/s/videos/multiselect.webm)  
 (Click to view in better quality.)
-
-M3n7sh Test
