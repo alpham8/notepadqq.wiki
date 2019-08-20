@@ -38,5 +38,10 @@ make
 ```
 5. Notepadqq should successfully compile, and the compiled `.app` can be found in `notepadqq-x.x.x/out/release/notepadqq.app`. You can copy the `notepadqq.app` file into your Applications directory, and you are all good to go!
 
+## Common issues
+
+### Compiling from command line works fine, but when trying from QtCreator it can't find the dependency uchardet.
+Make sure uchardet is installed from brew, then add path `/usr/local/bin` at the end of the PATH environment variable in the project build configuration.
+
 
 (Authored by [Meissa](https://github.com/Meissa))
