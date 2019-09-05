@@ -13,6 +13,11 @@ From within our [CodeMirror fork](https://github.com/notepadqq/CodeMirror):
     git checkout 4.8.0
     git checkout -b 4.8.0-nqq
     git merge 4.7.0-nqq
+    # Build and add artifact
+    npm install
+    npm build  # to create lib/codemirror.js
+    git add lib/codemirror.js && git commit
+    # Update remote
     git push --all
     git push --tags
 
