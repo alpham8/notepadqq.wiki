@@ -19,8 +19,15 @@ The following need to be done when releasing a new version:
   It builds the `.deb` and `.rpm` packages, the AppImages and the macOS disk image, and installs every `.deb` and
   `.rpm` on a clean system of its distribution. All jobs must pass.
 * **Git:** Create the tag `v<version>` on master and push it.
-* **GitHub:** Create the release for the tag as a draft, with the release notes. The release workflow starts on its
-  own, attaches all packages and then publishes the release.
+* **GitHub:** Create the release for the tag as a draft, with the release notes:
+
+      gh release create v<version> -R alpham8/notepadqq --draft --verify-tag --title "Notepadqq <version>" --notes-file <notes>
+
+* **Release workflow:** GitHub starts no workflow for a draft, so start it on the tag:
+
+      gh workflow run release.yml -R alpham8/notepadqq --ref v<version> -f tag=v<version>
+
+  It builds and checks all packages, attaches them to the draft and then publishes the release.
 * **Afterwards:** Set `POINTVERSION` to the next version with "+git", for example `2.2.1+git`.
 
 `build-tools/package-linux-distro.sh` refuses to package a release whose tag, `CMakeLists.txt` version and
