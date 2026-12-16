@@ -1,3 +1,5 @@
+> **Source:** This page is copied from [PNGs color profiles](https://github.com/notepadqq/notepadqq/wiki/PNGs-color-profiles) in the wiki of the original Notepadqq project, written by its contributors.
+
 See https://github.com/notepadqq/notepadqq/issues/77
 
 Fix color profile (and drastically reduce images size) by running:

@@ -1,3 +1,5 @@
+> **Source:** This page is copied from [Extensions Manifest](https://github.com/notepadqq/notepadqq/wiki/Extensions-Manifest) in the wiki of the original Notepadqq project, written by its contributors.
+
 # Extensions Manifest
 
 The manifest is a special file, called `nqq-manifest.json` and located within the main directory of your extension, that describes the extension. For example:

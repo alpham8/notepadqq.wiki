@@ -1,38 +1,27 @@
-### Merge Upstream Changes
+> **Source:** This page is based on [How to update CodeMirror](https://github.com/notepadqq/notepadqq/wiki/How-to-update-CodeMirror)
+> in the wiki of the original Notepadqq project, written by its contributors, and updated for this fork: CodeMirror
+> is no longer kept in a separate fork, but in the source tree.
 
-Let's assume that Notepadqq is currently using CodeMirror 4.7.0 and you want to upgrade it to CodeMirror 4.8.0.
-From within our [CodeMirror fork](https://github.com/notepadqq/CodeMirror):
+### Update CodeMirror
 
-    git remote add upstream https://github.com/codemirror/CodeMirror.git # First time only
-    git checkout 4.7.0-nqq
-    git pull origin 4.7.0-nqq
-    git checkout master
-    git pull origin master
-    git pull upstream master
-    git fetch upstream --tags
-    git checkout 4.8.0
-    git checkout -b 4.8.0-nqq
-    git merge 4.7.0-nqq
-    
-    # Build and add artifact
-    npm install
-    npm build  # to create lib/codemirror.js
-    git add lib/codemirror.js && git commit
-    
-    # Update remote
-    git push --all
-    git push --tags
+Notepadqq keeps CodeMirror 5 in `src/editor/libs/codemirror`, taken from the npm package `codemirror`.
+Notepadqq's own changes to it are listed in
+[`NQQ-PATCHES.md`](https://github.com/alpham8/notepadqq/blob/master/src/editor/libs/codemirror/NQQ-PATCHES.md) in that
+directory. `lib/codemirror.js` is the unchanged upstream build.
 
-Then, remember to update the subtree in Notepadqq to point to the new 4.8.0-nqq branch.
-<!--
-    git remote add -f CodeMirror git@github.com:notepadqq/CodeMirror.git  # First time only
-    cd src/editor/libs/codemirror
-    git pull -s subtree CodeMirror 4.8.0-nqq
--->
+To update to a new version:
+
+1. Download the npm package of the new version, for example with `npm pack codemirror@5.65.21`, and check its
+   integrity.
+2. Replace `src/editor/libs/codemirror` with the package's contents, keeping `NQQ-PATCHES.md`.
+3. Apply the changes listed in `NQQ-PATCHES.md` again, including the modes and addons Notepadqq added.
+4. Update the version and the date in `NQQ-PATCHES.md`.
+5. Build and run the tests (`ctest --preset release`).
+
 ### Add any new Language to Nqq
 
-You can run the following command to get an idea of what modes were introduced between the two versions:
+You can run the following command to get an idea of what modes were introduced between two versions:
 
-    git diff 4.7.0-nqq 4.8.0-nqq -- mode/meta.js
+    git diff <old commit> <new commit> -- src/editor/libs/codemirror/mode/meta.js
 
-Then, follow the instructions on how to add a new mode: https://github.com/notepadqq/notepadqq/wiki/How-to-let-Notepadqq-see-a-new-CodeMirror-language-%28mode%29
+Then, follow the instructions on [how to add a new mode](How-to-let-Notepadqq-see-a-new-CodeMirror-language-(mode)).

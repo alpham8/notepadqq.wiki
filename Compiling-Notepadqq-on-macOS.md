@@ -1,38 +1,44 @@
+> **Source:** This page is based on [Compiling Notepadqq on macOS](https://github.com/notepadqq/notepadqq/wiki/Compiling-Notepadqq-on-macOS)
+> in the wiki of the original Notepadqq project, originally authored by [Meissa](https://github.com/Meissa), and
+> updated for this fork: Notepadqq now builds with CMake instead of `./configure` and `make`.
+
 <p align="center"><img src="https://notepadqq.com/_static/screenshots/macos.png" width="755">
+
+Ready-made disk images for Apple silicon are on the [releases page](https://github.com/alpham8/notepadqq/releases).
 
 ## Compile Instructions
 
 ### Dependencies
 
-Notepadqq requires at least version 6.x of `qt`, along with `QtWebEngine` to compile. The easiest way to download and install the required dependencies is through Homebrew:
+Notepadqq requires Qt 6 with QtWebEngine. The easiest way to install the dependencies is through Homebrew:
 
 1. Install [Homebrew](https://brew.sh/) following the instructions on their website, if you do not already have it.
 1. Open a terminal and install the dependencies with the `brew` command:
 ```
-brew install qt uchardet pkg-config
+brew install cmake ninja qt@6 uchardet editorconfig hunspell
 ```
-
-4. Open a new terminal session so that the system variable change takes effect.
+3. Let CMake and pkg-config find them, in the terminal you build in:
+```
+export PATH="$(brew --prefix qt@6)/bin:$PATH"
+export CMAKE_PREFIX_PATH="$(brew --prefix qt@6)"
+export PKG_CONFIG_PATH="$(brew --prefix uchardet)/lib/pkgconfig:$(brew --prefix editorconfig)/lib/pkgconfig:$(brew --prefix hunspell)/lib/pkgconfig"
+```
 
 ### Compiling Notepadqq
-1. Grab the newest source code zip from the [releases](https://github.com/notepadqq/notepadqq/releases) page or clone the git repository for a bleeding edge build.
-1. `cd` into the directory in your favourite terminal app
-1. Run the `configure` script:
+1. Clone the git repository with its submodules:
 ```
-./configure
+git clone --recursive https://github.com/alpham8/notepadqq.git
+cd notepadqq
 ```
-The script should find successfully all the required qt libraries and generate a Makefile. If the script says "Not Found" for any of the required libraries, please make sure that you have installed the required libraries and that they are in PATH.
-
-4. Compile it!
+2. Configure and build:
 ```
-make
+cmake --preset release
+cmake --build --preset release
 ```
-5. Notepadqq should successfully compile, and the compiled `.app` can be found in `out/release/notepadqq.app`. You can copy the `notepadqq.app` file into your Applications directory, and you are all good to go!
+3. The compiled app is `build/release/notepadqq.app`. You can copy it into your Applications directory.
 
 ## Common issues
 
-### Compiling from command line works fine, but when trying from QtCreator it can't find the dependency uchardet.
-Make sure uchardet is installed from brew, then add path `/usr/local/bin` at the end of the PATH environment variable in the project build configuration.
-
-
-(Authored by [Meissa](https://github.com/Meissa))
+### Compiling from the command line works, but Qt Creator can't find uchardet, editorconfig or hunspell.
+Make sure they are installed from brew, then set `PKG_CONFIG_PATH` as above and add the Homebrew `bin` directory
+(`/opt/homebrew/bin` on Apple silicon, `/usr/local/bin` on Intel) to `PATH` in the project's build environment.

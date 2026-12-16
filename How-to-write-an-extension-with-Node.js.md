@@ -1,3 +1,5 @@
+> **Source:** This page is copied from [How to write an extension with Node.js](https://github.com/notepadqq/notepadqq/wiki/How-to-write-an-extension-with-Node.js) in the wiki of the original Notepadqq project, written by its contributors.
+
 # How to write an extension with Node.js
 
 ### What you'll need

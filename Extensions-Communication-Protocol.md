@@ -1,3 +1,7 @@
+> **Source:** This page is copied from [Extensions Communication Protocol](https://github.com/notepadqq/notepadqq/wiki/Extensions-Communication-Protocol) in the wiki of the original Notepadqq project, written by its contributors.
+>
+> Extensions are part of Notepadqq today (menu **Extensions → Install Extension...**); the alpha warning below is from the original page.
+
 # Extensions Communication Protocol
 
 **WARNING: THIS IS AN ALPHA FEATURE. YOU WON'T FIND IT IN THE NOTEPADQQ MASTER BRANCH.**
