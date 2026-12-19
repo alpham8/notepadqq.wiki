@@ -12,6 +12,10 @@ The following need to be done when releasing a new version:
   [com.notepadqq.Notepadqq.metainfo.xml](https://github.com/alpham8/notepadqq/blob/master/support_files/com.notepadqq.Notepadqq.metainfo.xml).
 * **Manpage:** Update version and date info in
   [notepadqq.1](https://github.com/alpham8/notepadqq/blob/master/support_files/manpage/notepadqq.1).
+* **macOS runners:** GitHub often cancels macOS jobs because it has no runner free. `tools/github-ci.py` reruns them
+  until they ran: `tools/github-ci.py merge <PR>... --dry-run-tag v<version>` merges the pull requests once all their
+  checks passed and then does the dry run below; `tools/github-ci.py release <run> v<version>` follows the release
+  run. Started with `systemd-run --user`, it keeps running when the terminal closes; see `--help`.
 * **Dry run:** Run the release workflow without publishing anything:
 
       gh workflow run release.yml -R alpham8/notepadqq --ref master -f tag=v<version> -f dry_run=true
